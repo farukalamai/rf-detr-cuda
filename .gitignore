@@ -17,11 +17,6 @@ __pycache__/
 .venv/
 *.egg-info/
 
-# Assets (large files)
-assets/*.jpg
-assets/*.png
-assets/*.mp4
-assets/*.npz
 
 # IDE
 .vscode/

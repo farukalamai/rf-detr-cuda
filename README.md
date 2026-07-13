@@ -57,4 +57,4 @@ cmake --build build -j$(nproc)
 
 - [RF-DETR](https://github.com/roboflow/rf-detr)
 - [RF-DETR CPP](https://github.com/infracv/rf-detr-cpp)
-- [Deformable-DETR](https://github.com/fundamentalvision/Deformable-DETR) — reference CUDA kernel for Part 3/4
+- [Deformable-DETR](https://github.com/fundamentalvision/Deformable-DETR)
