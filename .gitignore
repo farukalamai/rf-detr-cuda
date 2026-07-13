@@ -1,0 +1,45 @@
+# Build output
+build/
+out/
+
+# Reference repos (local only, not part of this project)
+rf-detr/
+rf-detr-cpp/
+
+# Project planning docs (not for public repo)
+PLAN.md
+docs/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+*.egg-info/
+
+# Assets (large files)
+assets/*.jpg
+assets/*.png
+assets/*.mp4
+assets/*.npz
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude Code
+.claude/
+excalidraw.log
+
+# CUDA build artifacts
+*.o
+*.a
+*.so
+*.ptx
+*.cubin
