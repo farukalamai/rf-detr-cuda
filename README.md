@@ -15,7 +15,7 @@ Medium blog series.
 | # | Part | Status |
 |---|------|--------|
 | 1 | Fused Image Preprocessing Kernel | ✅ |
-| 2 | Bilinear Grid Sampling | 🔜 |
+| 2 | Bilinear Grid Sampling | ✅ |
 | 3 | Multi-Scale Deformable Attention — the kernel RF-DETR ships without | 🔜 |
 | 4 | MSDA with Tensor Cores (FP16 + WMMA) | 🔜 |
 
@@ -36,6 +36,22 @@ once, compute everything in registers, write the output once.
 - `__ldg` read-only cache for input-only buffers
 - Branchless arithmetic with `fmaxf` / `fminf`
 - Host-side constant folding to reduce per-thread instruction count
+
+---
+
+## Part 2 — Bilinear Grid Sampling
+
+Multi-Scale Deformable Attention samples feature maps at irregular fractional
+coordinates — each decoder query attends to a different set of locations.
+This post implements that primitive in three tiers, showing how memory access
+patterns and thread assignment interact with GPU performance.
+
+**Key concepts covered:**
+- Irregular memory access and its cache behavior
+- CUDA texture objects: `cudaTextureDesc`, `cudaFilterModeLinear`, `tex2DLayered`
+- Hardware bilinear interpolation vs manual gather
+- float4 vectorized loads and HWC layout for coalesced channel reads
+- Thread assignment strategy: more threads = better occupancy
 
 ---
 

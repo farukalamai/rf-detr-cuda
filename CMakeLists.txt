@@ -30,11 +30,20 @@ foreach(target
 endforeach()
 
 # ---------------------------------------------------------------------------
-# Post 2: Bilinear Grid Sampling  (files added as the project grows)
+# Post 2: Bilinear Grid Sampling
 # ---------------------------------------------------------------------------
-# add_executable(bench_bilinear_naive     src/bilinear/naive.cu)
-# add_executable(bench_bilinear_texture   src/bilinear/texture.cu)
-# add_executable(bench_bilinear_vec       src/bilinear/vectorized.cu)
+add_executable(bench_bilinear_naive     src/bilinear/naive.cu)
+add_executable(bench_bilinear_texture   src/bilinear/texture.cu)
+add_executable(bench_bilinear_vec       src/bilinear/vectorized.cu)
+
+foreach(target
+    bench_bilinear_naive
+    bench_bilinear_texture
+    bench_bilinear_vec)
+    target_include_directories(${target} PRIVATE include)
+    set_target_properties(${target} PROPERTIES
+        CUDA_SEPARABLE_COMPILATION ON)
+endforeach()
 
 # ---------------------------------------------------------------------------
 # Post 3: Multi-Scale Deformable Attention  (files added as project grows)
