@@ -1,4 +1,5 @@
-# RF-DETR CUDA
+<img width="1168" height="784" alt="RF-DETR-CUDA" src="https://github.com/user-attachments/assets/56047336-2c10-40e4-b1e9-6c34d2bbc8b7" />
+
 
 From-scratch CUDA implementation of the compute-critical kernels in
 [RF-DETR](https://github.com/roboflow/rf-detr) — a state-of-the-art
