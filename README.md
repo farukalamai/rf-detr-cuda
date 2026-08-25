@@ -1,3 +1,5 @@
+
+
 <img width="1168" height="784" alt="RF-DETR-CUDA" src="https://github.com/user-attachments/assets/56047336-2c10-40e4-b1e9-6c34d2bbc8b7" />
 
 
@@ -59,7 +61,7 @@ patterns and thread assignment interact with GPU performance.
 ## Build
 
 ```sh
-git clone https://github.com/your-username/rf-detr-cuda
+git clone https://github.com/farukalamai/rf-detr-cuda
 cd rf-detr-cuda
 
 # Replace 89 with your GPU's compute capability:
